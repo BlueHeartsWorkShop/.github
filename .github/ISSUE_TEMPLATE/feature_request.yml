@@ -1,0 +1,25 @@
+name: Feature request / 기능 제안
+description: Suggest an improvement or new feature / 새로운 기능이나 개선 아이디어를 제안합니다.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case / 배경 및 사용 사례
+      description: What problem does this solve? / 어떤 문제를 해결하고 싶은지 알려 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution / 제안 내용
+      description: Describe the API, UX, or behavior you envision. / 원하시는 API, UX, 동작 방식을 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / 검토한 대안
+      description: Any workarounds or alternatives you've tried? / 시도해 본 우회 방법이나 대안이 있다면 적어 주세요.
+    validations:
+      required: false

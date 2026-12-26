@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="BlueHearts WorkShop">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111c33"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="0.82" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heart-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg-dark)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-dark)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" fill="none" stroke="#1e293b"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
+    <line x1="920" y1="0" x2="920" y2="320"/>
+    <line x1="1000" y1="0" x2="1000" y2="320"/>
+    <line x1="1080" y1="0" x2="1080" y2="320"/>
+    <line x1="860" y1="80" x2="1200" y2="80"/>
+    <line x1="860" y1="160" x2="1200" y2="160"/>
+    <line x1="860" y1="240" x2="1200" y2="240"/>
+  </g>
+
+  <!-- Minimal geometric blue heart mark -->
+  <g transform="translate(960, 74)">
+    <polygon points="80,156 12,84 44,32 80,62 116,32 148,84" fill="none" stroke="url(#heart-dark)" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="80,140 30,84 52,50 80,74 108,50 130,84" fill="#38bdf8" fill-opacity="0.14"/>
+    <polyline points="56,92 42,80 56,68" fill="none" stroke="#f1f5f9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="104,92 118,80 104,68" fill="none" stroke="#f1f5f9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="80" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3.5" fill="#38bdf8">OPEN-SOURCE WORKSHOP</text>
+  <text x="78" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#f1f5f9">BlueHearts WorkShop</text>
+  <text x="80" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">Practical Frontend UI Components &amp; Local-First Dev Tools</text>
+  <line x1="80" y1="244" x2="540" y2="244" stroke="#334155" stroke-width="1.5"/>
+  <line x1="80" y1="244" x2="210" y2="244" stroke="#38bdf8" stroke-width="2"/>
+  <text x="80" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">Framework-Agnostic Cores  ·  Accessibility  ·  TypeScript  ·  MIT</text>
+</svg>

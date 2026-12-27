@@ -27,22 +27,29 @@ An open-source workshop crafting practical frontend UI components and local-firs
 
 | Project | Summary (KO / EN) | Links |
 | --- | --- | --- |
-| **[konva-editable-text](https://github.com/BlueHeartsWorkShop/konva-editable-text)** | IME 대응 인라인 에디터·터치 제스처·Undo/Redo를 갖춘 Konva 텍스트 편집 라이브러리<br/>Editable Konva text with an IME-aware inline editor, native Pointer Events touch gestures & undo/redo | [Demo](https://blueheartsworkshop.github.io/konva-editable-text/) |
-| **[elastic-timetable](https://github.com/BlueHeartsWorkShop/elastic-timetable)** | 겹치는 예약을 찌그러뜨리지 않고 탄력적으로 쌓는 멀티 프레임워크 타임테이블<br/>Elastic-row timetable for React, Vue 3, Svelte 5 & Web Components | [Demo](https://blueheartsworkshop.github.io/elastic-timetable/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/elastic-timetable-react) |
-| **[color-picker](https://github.com/BlueHeartsWorkShop/color-picker)** | 프레임워크 무관 코어 + React·Vue 3·Svelte 컬러 피커 툴킷 (OKLCH·WCAG·EyeDropper·RTL)<br/>shadcn-style color picker toolkit with framework-agnostic core | [Demo](https://blueheartsworkshop.github.io/color-picker/) · [npm](https://www.npmjs.com/package/@blueheart0/color-picker-react) |
-| **[date-time-picker](https://github.com/BlueHeartsWorkShop/date-time-picker)** | shadcn/ui · Tailwind CSS v4 · Radix UI 기반 React 날짜·시간 선택 컴포넌트 (15종 달력 · `quickJump` · 휠 시간 선택 · 다중 날짜 · 무의존성 코어 & WC/Vue/Svelte 어댑터)<br/>Accessible date & time picker for React with 15 calendar systems, quick-jump, wheel time picker, multi-date selection, and a zero-dependency core with WC/Vue/Svelte adapters | [Demo](https://blueheartsworkshop.github.io/date-time-picker/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/date-time-picker) |
-| **[svelte-masonry](https://github.com/BlueHeartsWorkShop/svelte-masonry)** | 스크롤 위치 보존·네이티브 CSS 향상·DOM 가상화를 지원하는 Svelte 5 반응형 메이슨리<br/>Responsive masonry for Svelte 5 with scroll preservation & framework-agnostic core | [Demo](https://blueheartsworkshop.github.io/svelte-masonry/) |
-| **[vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem)** | Markdown 볼트 + SQLite FTS5/벡터 하이브리드 검색 + MCP + 모니터 라이브러리<br/>Local-first LLM wiki & hybrid memory library | [npm](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem-monitor) |
+| **[elastic-timetable](https://github.com/BlueHeartsWorkShop/elastic-timetable)** | 겹치는 예약을 찌그러뜨리지 않고 탄력적으로 쌓는 멀티 프레임워크 타임테이블 · 캘린더<br/>Elastic-row multi-view timetable & calendar for React, Vue 3, Svelte 5 & Web Components | [Demo](https://blueheartsworkshop.github.io/elastic-timetable/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/elastic-timetable-react) |
+| **[date-time-picker](https://github.com/BlueHeartsWorkShop/date-time-picker)** | 15종 달력 · RTL · 타임존 · 휠 시간 선택 · 다중 날짜를 갖춘 React·Vue·Svelte·WC 날짜·시간 선택기<br/>Accessible date & time picker for React, Vue, Svelte & Web Components (15 calendars, RTL, time zones, shadcn/ui) | [Demo](https://blueheartsworkshop.github.io/date-time-picker/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/date-time-picker) |
+| **[color-picker](https://github.com/BlueHeartsWorkShop/color-picker)** | OKLCH · Display P3 · APCA/WCAG 대비 · 그라데이션 · EyeDropper를 지원하는 멀티 프레임워크 컬러 피커<br/>shadcn-style color picker for React, Vue 3, Svelte & Web Components (OKLCH, Display P3, APCA/WCAG, EyeDropper) | [Demo](https://blueheartsworkshop.github.io/color-picker/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/color-picker-react) |
+| **[masonry](https://github.com/BlueHeartsWorkShop/masonry)** | 스크롤 위치 보존 · 네이티브 CSS Grid Lanes · DOM 가상화를 지원하는 멀티 프레임워크 메이슨리 엔진<br/>Responsive multi-framework masonry for React, Vue 3, Svelte 5 & Web Components with scroll anchoring & virtualization | [Demo](https://blueheartsworkshop.github.io/masonry/) · [npm](https://www.npmjs.com/package/@blueheartsworkshop/masonry) |
+| **[konva-editable-text](https://github.com/BlueHeartsWorkShop/konva-editable-text)** | 한글/CJK IME 대응 인라인 에디터 · 터치 제스처 · Undo/Redo를 갖춘 Konva 텍스트 편집 라이브러리<br/>Editable Konva text with an IME-aware inline editor, native Pointer Events touch gestures & undo/redo | [Demo](https://blueheartsworkshop.github.io/konva-editable-text/) · [npm](https://www.npmjs.com/package/konva-editable-text) |
+| **[vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem)** | Markdown 볼트 + SQLite FTS5/벡터 하이브리드 검색 + MCP + 모니터 라이브러리<br/>Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor) | [npm](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem-monitor) |
+| **[typed-firestore-odm](https://github.com/BlueHeartsWorkShop/typed-firestore-odm)** | Standard Schema v1(Zod·Valibot·ArkType) 검증과 Admin·Web·Memory 어댑터를 제공하는 타입 안전 Firestore ODM<br/>Type-safe Firestore ODM for TypeScript with Standard Schema v1, converter pipelines, cursor pagination & Admin/Web/Memory adapters | [Docs](https://blueheartsworkshop.github.io/typed-firestore-odm/) |
 
 ---
 
-## Tech Blog & Case Studies / 기술 블로그 · 사례 소개
+## Engineering Notes & Tech Blog / 엔지니어링 노트 · 기술 블로그
 
-오픈소스 설계 과정, IME/접근성/가상화 트러블슈팅, 실무 사례를 연재할 기술 블로그 허브입니다.
+오픈소스 설계 과정과 실무 트러블슈팅을 정리한 엔지니어링 노트 7편을 공개하고 있습니다.
 
-Architecture notes, edge-case deep dives, and open-source case studies will be published at our workshop hub:
+Architecture notes and engineering deep dives published at **[blueheartsworkshop.github.io](https://blueheartsworkshop.github.io)**:
 
-👉 **[https://blueheartsworkshop.github.io](https://blueheartsworkshop.github.io)**
+- [예약이 몰려도 카드가 찌그러지는 것, 아래로 늘려서 solved](https://blueheartsworkshop.github.io/notes/elastic-timetable-layout.html) (`elastic-timetable`)
+- [캔버스 위에서 한글을 치면 왜 자꾸 글자가 꼬일까](https://blueheartsworkshop.github.io/notes/konva-editable-text-ime.html) (`konva-editable-text`)
+- [AI가 어제 한 결정을 기억하게 만드는 로컬 메모장](https://blueheartsworkshop.github.io/notes/vault-mem-local-first.html) (`vault-mem`)
+- [같은 밝기라는데 노랑은 눈부시고 파랑은 어두운 이유 — OKLCH 컬러 피커 만들기](https://blueheartsworkshop.github.io/notes/color-picker-oklch.html) (`color-picker`)
+- [단순한 달력 하나 만들려다 15개 역법과 타임존을 만나기까지](https://blueheartsworkshop.github.io/notes/date-time-picker-calendars.html) (`date-time-picker`)
+- [핀터레스트 격자에서 빈틈을 메워도 보던 사진은 제자리에](https://blueheartsworkshop.github.io/notes/masonry-layout-engine.html) (`masonry`)
+- [Firestore 꺼낼 때마다 타입 캐스팅하다 지쳐서 만든 ODM](https://blueheartsworkshop.github.io/notes/typed-firestore-odm.html) (`typed-firestore-odm`)
 
 ---
 

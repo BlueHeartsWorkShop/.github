@@ -43,7 +43,7 @@ An open-source workshop crafting practical frontend UI components and local-firs
 
 Architecture notes and engineering deep dives published at **[blueheartsworkshop.github.io](https://blueheartsworkshop.github.io)**:
 
-- [예약이 몰려도 카드가 찌그러지는 것, 아래로 늘려서 solved](https://blueheartsworkshop.github.io/notes/elastic-timetable-layout.html) (`elastic-timetable`)
+- [예약이 몰려도 카드가 안 찌그러지는 시간표 만들기](https://blueheartsworkshop.github.io/notes/elastic-timetable-layout.html) (`elastic-timetable`)
 - [캔버스 위에서 한글을 치면 왜 자꾸 글자가 꼬일까](https://blueheartsworkshop.github.io/notes/konva-editable-text-ime.html) (`konva-editable-text`)
 - [AI가 어제 한 결정을 기억하게 만드는 로컬 메모장](https://blueheartsworkshop.github.io/notes/vault-mem-local-first.html) (`vault-mem`)
 - [같은 밝기라는데 노랑은 눈부시고 파랑은 어두운 이유 — OKLCH 컬러 피커 만들기](https://blueheartsworkshop.github.io/notes/color-picker-oklch.html) (`color-picker`)

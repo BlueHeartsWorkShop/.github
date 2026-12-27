@@ -9,6 +9,7 @@
   <a href="https://www.npmjs.com/org/blueheartsworkshop"><img src="https://img.shields.io/badge/npm-%40blueheartsworkshop-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
   <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=38bdf8" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/License-MIT-0f172a?style=flat-square" alt="MIT License"/>
+  <a href="https://github.com/sponsors/blueheart0"><img src="https://img.shields.io/badge/Sponsor-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor"/></a>
 </p>
 
 ## Philosophy / 핵심 철학
@@ -62,6 +63,7 @@ Architecture notes and engineering deep dives published at **[blueheartsworkshop
 ## Maintainer & Contributing / 메인테이너 · 기여 안내
 
 - Maintainer: **[@blueheart0](https://github.com/blueheart0)**
+- Sponsor: **[GitHub Sponsors](https://github.com/sponsors/blueheart0)**
 - [Contributing Guide / 기여 가이드](https://github.com/BlueHeartsWorkShop/.github/blob/main/CONTRIBUTING.md)
 - [Security Policy / 보안 정책](https://github.com/BlueHeartsWorkShop/.github/blob/main/SECURITY.md)
 - [Code of Conduct / 행동 강령](https://github.com/BlueHeartsWorkShop/.github/blob/main/CODE_OF_CONDUCT.md)

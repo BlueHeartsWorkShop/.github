@@ -7,6 +7,9 @@
   <a href="https://blueheartsworkshop.github.io"><img src="https://img.shields.io/badge/Tech%20Blog-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="Tech Blog"/></a>
   <a href="https://github.com/BlueHeartsWorkShop"><img src="https://img.shields.io/badge/GitHub-BlueHeartsWorkShop-0f172a?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.npmjs.com/org/blueheartsworkshop"><img src="https://img.shields.io/badge/npm-%40blueheartsworkshop-0f172a?style=flat-square&logo=npm&logoColor=white" alt="npm"/></a>
+  <a href="https://velog.io/@k10130219/posts"><img src="https://img.shields.io/badge/Velog-20c997?style=flat-square&logo=velog&logoColor=white" alt="Velog"/></a>
+  <a href="https://dev.to/blueheart0"><img src="https://img.shields.io/badge/DEV.to-0f172a?style=flat-square&logo=devdotto&logoColor=white" alt="DEV.to"/></a>
+  <a href="https://www.linkedin.com/in/blueheart/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=38bdf8" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/License-MIT-0f172a?style=flat-square" alt="MIT License"/>
   <a href="https://github.com/sponsors/blueheart0"><img src="https://img.shields.io/badge/Sponsor-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor"/></a>
@@ -35,6 +38,7 @@ An open-source workshop crafting practical frontend UI components and local-firs
 | **[konva-editable-text](https://github.com/BlueHeartsWorkShop/konva-editable-text)** | 한글/CJK IME 대응 인라인 에디터 · 터치 제스처 · Undo/Redo를 갖춘 Konva 텍스트 편집 라이브러리<br/>Editable Konva text with an IME-aware inline editor, native Pointer Events touch gestures & undo/redo | [Demo](https://blueheartsworkshop.github.io/konva-editable-text/) · [npm](https://www.npmjs.com/package/konva-editable-text) |
 | **[vault-mem](https://github.com/BlueHeartsWorkShop/vault-mem)** | Markdown 볼트 + SQLite FTS5/벡터 하이브리드 검색 + MCP + 모니터 라이브러리<br/>Local-first LLM wiki & hybrid memory library (Markdown vault + SQLite FTS5/vector + MCP + Monitor) | [npm](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem) · [Monitor](https://www.npmjs.com/package/@blueheartsworkshop/vault-mem-monitor) |
 | **[typed-firestore-odm](https://github.com/BlueHeartsWorkShop/typed-firestore-odm)** | Standard Schema v1(Zod·Valibot·ArkType) 검증과 Admin·Web·Memory 어댑터를 제공하는 타입 안전 Firestore ODM<br/>Type-safe Firestore ODM for TypeScript with Standard Schema v1, converter pipelines, cursor pagination & Admin/Web/Memory adapters | [Docs](https://blueheartsworkshop.github.io/typed-firestore-odm/) |
+| **[canvas-magic-wand](https://github.com/BlueHeartsWorkShop/canvas-magic-wand)** | 의존성 없는 순수 Canvas 선택 도구: 매직 완드 선택, 윤곽선 추적, 마스크 형태 연산 및 AI 인페인팅·아웃페인팅 마스크 파이프라인<br/>Zero-dependency pure Canvas selection toolkit for TypeScript: magic wand selection, contour tracing, mask morphology, and AI inpainting/outpainting mask pipeline | [GitHub](https://github.com/BlueHeartsWorkShop/canvas-magic-wand) |
 
 ---
 
